@@ -1,0 +1,39 @@
+{
+  "name": "llm-skill-book",
+  "version": "0.1.0",
+  "description": "BookStack-backed LLM knowledge-book workflows for the S-wiki/bookllm project.",
+  "author": {
+    "name": "Hermes Agent",
+    "url": "https://github.com/wattxwei"
+  },
+  "homepage": "https://github.com/wattxwei/bookllm",
+  "repository": "https://github.com/wattxwei/bookllm",
+  "license": "MIT",
+  "keywords": [
+    "bookstack",
+    "llm",
+    "knowledge-base",
+    "wiki",
+    "agent"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "LLM Skill Book",
+    "shortDescription": "Maintain a BookStack-backed LLM knowledge book.",
+    "longDescription": "Adds an agent workflow for initializing, ingesting, querying, and auditing an LLM Skill Book inside the S-wiki/bookllm BookStack project.",
+    "developerName": "Hermes Agent",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/wattxwei/bookllm",
+    "defaultPrompt": [
+      "Use $llm-skill-book to ingest this source into S-wiki.",
+      "Use $llm-skill-book to query the LLM Skill Book.",
+      "Use $llm-skill-book to audit the knowledge book."
+    ],
+    "brandColor": "#2563EB"
+  }
+}

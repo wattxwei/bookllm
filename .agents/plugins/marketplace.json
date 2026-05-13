@@ -1,0 +1,20 @@
+{
+  "name": "bookllm",
+  "interface": {
+    "displayName": "BookLLM Plugins"
+  },
+  "plugins": [
+    {
+      "name": "llm-skill-book",
+      "source": {
+        "source": "local",
+        "path": "./plugins/llm-skill-book"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

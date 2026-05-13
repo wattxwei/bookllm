@@ -1,0 +1,4 @@
+interface:
+  display_name: "LLM Skill Book"
+  short_description: "BookStack-backed LLM wiki workflows"
+  default_prompt: "Use $llm-skill-book to ingest this source into the S-wiki knowledge book."
